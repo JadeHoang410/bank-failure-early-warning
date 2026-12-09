@@ -63,4 +63,4 @@ The FDIC API is public and needs no key. The download is about 370 MB and takes 
 
 ## How AI was used
 
-AI (Claude) drafted the code, the SQL and this README under the author's direction. The test design and the choice of baselines were set with the author.
+AI (Claude) drafted the code, the SQL and this README under the author's direction.
