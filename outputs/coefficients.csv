@@ -1,0 +1,17 @@
+feature,label,coefficient_per_sd,abs
+leverage_ratio,Leverage ratio,-5.074234838235401,5.074234838235401
+noncurrent_loans_pct,Noncurrent loans %,0.7066677156466052,0.7066677156466052
+roa,Return on assets,-0.6754047674701298,0.6754047674701298
+construction_to_assets,Construction loans / assets,0.3655483395912549,0.3655483395912549
+brokered_dep_pct,Brokered deposits %,0.3285941736134106,0.3285941736134106
+cost_of_funds,Cost of funds,0.31489197488877485,0.31489197488877485
+loans_to_deposits,Loans / deposits,0.18978530962741155,0.18978530962741155
+net_interest_margin,Net interest margin,0.17506792148998587,0.17506792148998587
+deposit_growth_yoy,Deposit growth (1 year),0.13658629492908628,0.13658629492908628
+liquid_assets_pct,Cash and securities / assets,-0.1338822196726871,0.1338822196726871
+provisions_to_assets,Provisions / assets,0.10907772833579985,0.10907772833579985
+cre_to_assets,Commercial real estate / assets,-0.07927076721218014,0.07927076721218014
+foreclosed_re_pct,Foreclosed real estate %,0.07244165985739787,0.07244165985739787
+log_assets,Size (log assets),-0.05208234939429304,0.05208234939429304
+uninsured_dep_pct,Uninsured deposits %,0.02421709228436914,0.02421709228436914
+net_chargeoffs_pct,Net charge-offs %,-0.020495346508733595,0.020495346508733595

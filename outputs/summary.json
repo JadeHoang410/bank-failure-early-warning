@@ -1,0 +1,222 @@
+{
+  "train_rows": 137080,
+  "train_positives": 1079,
+  "test_a_rows": 87376,
+  "test_b_rows": 254058,
+  "metrics": [
+    {
+      "test": "Test A: 2011-2013",
+      "model": "Logistic regression",
+      "auc": 0.9887,
+      "avg_precision": 0.4135,
+      "precision_top5": 0.1039,
+      "recall_top5": 0.9518,
+      "positives": 477,
+      "rows": 87376,
+      "base_rate": 0.0055
+    },
+    {
+      "test": "Test A: 2011-2013",
+      "model": "Gradient boosting",
+      "auc": 0.9924,
+      "avg_precision": 0.4803,
+      "precision_top5": 0.1071,
+      "recall_top5": 0.9811,
+      "positives": 477,
+      "rows": 87376,
+      "base_rate": 0.0055
+    },
+    {
+      "test": "Test A: 2011-2013",
+      "model": "Texas ratio (rule of thumb)",
+      "auc": 0.9671,
+      "avg_precision": 0.474,
+      "precision_top5": 0.1025,
+      "recall_top5": 0.9392,
+      "positives": 477,
+      "rows": 87376,
+      "base_rate": 0.0055
+    },
+    {
+      "test": "Test A: 2011-2013",
+      "model": "Low leverage ratio (rule of thumb)",
+      "auc": 0.9911,
+      "avg_precision": 0.3781,
+      "precision_top5": 0.1071,
+      "recall_top5": 0.9811,
+      "positives": 477,
+      "rows": 87376,
+      "base_rate": 0.0055
+    },
+    {
+      "test": "Test B: 2014-2025",
+      "model": "Logistic regression",
+      "auc": 0.9259,
+      "avg_precision": 0.2374,
+      "precision_top5": 0.0115,
+      "recall_top5": 0.8066,
+      "positives": 181,
+      "rows": 254058,
+      "base_rate": 0.0007
+    },
+    {
+      "test": "Test B: 2014-2025",
+      "model": "Gradient boosting",
+      "auc": 0.9257,
+      "avg_precision": 0.2779,
+      "precision_top5": 0.0117,
+      "recall_top5": 0.8177,
+      "positives": 181,
+      "rows": 254058,
+      "base_rate": 0.0007
+    },
+    {
+      "test": "Test B: 2014-2025",
+      "model": "Texas ratio (rule of thumb)",
+      "auc": 0.8603,
+      "avg_precision": 0.1168,
+      "precision_top5": 0.0109,
+      "recall_top5": 0.7624,
+      "positives": 181,
+      "rows": 254058,
+      "base_rate": 0.0007
+    },
+    {
+      "test": "Test B: 2014-2025",
+      "model": "Low leverage ratio (rule of thumb)",
+      "auc": 0.9343,
+      "avg_precision": 0.0661,
+      "precision_top5": 0.0113,
+      "recall_top5": 0.7901,
+      "positives": 181,
+      "rows": 254058,
+      "base_rate": 0.0007
+    }
+  ],
+  "top_signals": [
+    {
+      "label": "Leverage ratio",
+      "coefficient_per_sd": -5.074
+    },
+    {
+      "label": "Noncurrent loans %",
+      "coefficient_per_sd": 0.707
+    },
+    {
+      "label": "Return on assets",
+      "coefficient_per_sd": -0.675
+    },
+    {
+      "label": "Construction loans / assets",
+      "coefficient_per_sd": 0.366
+    },
+    {
+      "label": "Brokered deposits %",
+      "coefficient_per_sd": 0.329
+    },
+    {
+      "label": "Cost of funds",
+      "coefficient_per_sd": 0.315
+    },
+    {
+      "label": "Loans / deposits",
+      "coefficient_per_sd": 0.19
+    },
+    {
+      "label": "Net interest margin",
+      "coefficient_per_sd": 0.175
+    }
+  ],
+  "svb": [
+    {
+      "repdte": "2021-12-31",
+      "namefull": "SILICON VALLEY BANK",
+      "asset": 208581000.0,
+      "leverage_ratio": 7.2429,
+      "uninsured_dep_pct": 86.7242,
+      "liquid_assets_pct": 66.3594,
+      "deposit_growth_yoy": 85.5057,
+      "texas_ratio": 0.5551,
+      "score_logit": 0.0105,
+      "score_logit_pctile": 0.72,
+      "score_gbm_pctile": 0.9223,
+      "texas_pctile": 0.2812,
+      "uninsured_pctile": 0.9953,
+      "fails_within_1y": 0
+    },
+    {
+      "repdte": "2022-03-31",
+      "namefull": "SILICON VALLEY BANK",
+      "asset": 217804000.0,
+      "leverage_ratio": 7.0852,
+      "uninsured_dep_pct": 86.2804,
+      "liquid_assets_pct": 66.2371,
+      "deposit_growth_yoy": 60.0097,
+      "texas_ratio": 0.4907,
+      "score_logit": 0.0095,
+      "score_logit_pctile": 0.6787,
+      "score_gbm_pctile": 0.9165,
+      "texas_pctile": 0.2715,
+      "uninsured_pctile": 0.9952,
+      "fails_within_1y": 1
+    },
+    {
+      "repdte": "2022-06-30",
+      "namefull": "SILICON VALLEY BANK",
+      "asset": 211824000.0,
+      "leverage_ratio": 7.5502,
+      "uninsured_dep_pct": 86.94,
+      "liquid_assets_pct": 64.3048,
+      "deposit_growth_yoy": 28.9431,
+      "texas_ratio": 0.5857,
+      "score_logit": 0.0076,
+      "score_logit_pctile": 0.5959,
+      "score_gbm_pctile": 0.9355,
+      "texas_pctile": 0.2954,
+      "uninsured_pctile": 0.9954,
+      "fails_within_1y": 1
+    },
+    {
+      "repdte": "2022-09-30",
+      "namefull": "SILICON VALLEY BANK",
+      "asset": 210244000.0,
+      "leverage_ratio": 7.9136,
+      "uninsured_dep_pct": 86.7983,
+      "liquid_assets_pct": 63.2299,
+      "deposit_growth_yoy": 3.8257,
+      "texas_ratio": 0.5189,
+      "score_logit": 0.0062,
+      "score_logit_pctile": 0.5203,
+      "score_gbm_pctile": 0.7567,
+      "texas_pctile": 0.2854,
+      "uninsured_pctile": 0.9952,
+      "fails_within_1y": 1
+    },
+    {
+      "repdte": "2022-12-31",
+      "namefull": "SILICON VALLEY BANK",
+      "asset": 209026000.0,
+      "leverage_ratio": 7.9626,
+      "uninsured_dep_pct": 86.4373,
+      "liquid_assets_pct": 62.1014,
+      "deposit_growth_yoy": -8.3858,
+      "texas_ratio": 0.8567,
+      "score_logit": 0.0068,
+      "score_logit_pctile": 0.5583,
+      "score_gbm_pctile": 0.8638,
+      "texas_pctile": 0.369,
+      "uninsured_pctile": 0.9962,
+      "fails_within_1y": 1
+    }
+  ],
+  "flag_rate_by_quarters_before_failure": {
+    "0": 0.959,
+    "1": 0.931,
+    "2": 0.901,
+    "3": 0.86,
+    "4": 0.87,
+    "5": 0.85,
+    "6": 0.74,
+    "7": 0.744
+  }
+}
