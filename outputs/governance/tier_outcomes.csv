@@ -1,0 +1,4 @@
+tier,bank_quarters,failures_next_year,failure_rate
+Tier 1: Escalate,3385,403,0.11905465288035451
+Tier 2: Watchlist,13660,201,0.014714494875549048
+Tier 3: No action,324389,54,0.00016646680374488655

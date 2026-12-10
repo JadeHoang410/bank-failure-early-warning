@@ -1,0 +1,280 @@
+{
+  "drift_alerts_by_feature": {
+    "Cash and securities / assets": [
+      2012,
+      2013,
+      2021,
+      2022
+    ],
+    "Construction loans / assets": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Cost of funds": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Deposit growth (1 year)": [
+      2020,
+      2021,
+      2023
+    ],
+    "Foreclosed real estate %": [
+      2011,
+      2012,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Leverage ratio": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2023,
+      2024,
+      2025
+    ],
+    "Loans / deposits": [
+      2011,
+      2012,
+      2013,
+      2021,
+      2022
+    ],
+    "Net charge-offs %": [
+      2018,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Net interest margin": [
+      2021,
+      2022
+    ],
+    "Noncurrent loans %": [
+      2011,
+      2022,
+      2023,
+      2024
+    ],
+    "Provisions / assets": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Return on assets": [
+      2018,
+      2019,
+      2021
+    ],
+    "Size (log assets)": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Uninsured deposits %": [
+      2011,
+      2012
+    ]
+  },
+  "first_alert_year": 2011,
+  "uninsured_deposits_psi": {
+    "2011": 0.887,
+    "2012": 0.803,
+    "2013": 0.246,
+    "2014": 0.161,
+    "2015": 0.095,
+    "2016": 0.058,
+    "2017": 0.035,
+    "2018": 0.02,
+    "2019": 0.011,
+    "2020": 0.019,
+    "2021": 0.092,
+    "2022": 0.174,
+    "2023": 0.114,
+    "2024": 0.104,
+    "2025": 0.12
+  },
+  "performance_by_year": [
+    {
+      "year": 2011,
+      "failures": 269,
+      "auc": 0.99,
+      "caught_top5": 0.955
+    },
+    {
+      "year": 2012,
+      "failures": 129,
+      "auc": 0.992,
+      "caught_top5": 1.0
+    },
+    {
+      "year": 2013,
+      "failures": 79,
+      "auc": 0.982,
+      "caught_top5": 0.911
+    },
+    {
+      "year": 2014,
+      "failures": 46,
+      "auc": 0.99,
+      "caught_top5": 0.957
+    },
+    {
+      "year": 2015,
+      "failures": 23,
+      "auc": 0.997,
+      "caught_top5": 1.0
+    },
+    {
+      "year": 2016,
+      "failures": 29,
+      "auc": 0.972,
+      "caught_top5": 0.966
+    },
+    {
+      "year": 2017,
+      "failures": 9,
+      "auc": 0.753,
+      "caught_top5": 0.667
+    },
+    {
+      "year": 2018,
+      "failures": 6,
+      "auc": 0.841,
+      "caught_top5": 0.5
+    },
+    {
+      "year": 2019,
+      "failures": 19,
+      "auc": 0.983,
+      "caught_top5": 0.947
+    },
+    {
+      "year": 2020,
+      "failures": 7,
+      "auc": 0.998,
+      "caught_top5": 1.0
+    },
+    {
+      "year": 2021,
+      "failures": 0,
+      "auc": NaN,
+      "caught_top5": NaN
+    },
+    {
+      "year": 2022,
+      "failures": 14,
+      "auc": 0.696,
+      "caught_top5": 0.071
+    },
+    {
+      "year": 2023,
+      "failures": 9,
+      "auc": 0.925,
+      "caught_top5": 0.667
+    },
+    {
+      "year": 2024,
+      "failures": 9,
+      "auc": 0.665,
+      "caught_top5": 0.111
+    },
+    {
+      "year": 2025,
+      "failures": 10,
+      "auc": 0.97,
+      "caught_top5": 0.9
+    }
+  ],
+  "tier_outcomes": [
+    {
+      "tier": "Tier 1: Escalate",
+      "bank_quarters": 3385,
+      "failures_next_year": 403,
+      "failure_rate": 0.1191
+    },
+    {
+      "tier": "Tier 2: Watchlist",
+      "bank_quarters": 13660,
+      "failures_next_year": 201,
+      "failure_rate": 0.0147
+    },
+    {
+      "tier": "Tier 3: No action",
+      "bank_quarters": 324389,
+      "failures_next_year": 54,
+      "failure_rate": 0.0002
+    }
+  ],
+  "reason_frequency": {
+    "Leverage ratio": 0.972,
+    "Noncurrent loans %": 0.637,
+    "Return on assets": 0.526,
+    "Brokered deposits %": 0.256,
+    "Foreclosed real estate %": 0.137,
+    "Loans / deposits": 0.11,
+    "Construction loans / assets": 0.08,
+    "Net interest margin": 0.068
+  },
+  "retraining": [
+    {
+      "model": "Original (trained 2006-2009)",
+      "auc": 0.9042,
+      "avg_precision": 0.2313,
+      "caught_top5": 0.7556,
+      "failures_in_test": 135
+    },
+    {
+      "model": "Retrained (adds 2011-2013)",
+      "auc": 0.9124,
+      "avg_precision": 0.2596,
+      "caught_top5": 0.7556,
+      "failures_in_test": 135
+    }
+  ]
+}

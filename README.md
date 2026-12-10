@@ -44,6 +44,22 @@ Using only what a bank reports each quarter, can we tell which banks will fail w
 | | Texas ratio | 0.860 | 0.12 | 76% | 1.1% |
 | | Low leverage ratio | 0.934 | 0.07 | 79% | 1.1% |
 
+## Governance pack: could a bank actually run this model?
+
+Building a model is the easy part. Banks struggle to monitor, explain and control models once they are in use, so this project adds what a model-risk team would ask for (`src/governance.py`, `docs/model_card.md`).
+
+- **Performance is checked every year, and it breaks when failures change type.** From 2011 to 2020 the riskiest 5% caught 50% to 100% of each year's failures, mostly above 90%. On 2022 reports it caught 1 of 14 (7%), the year of the deposit runs (SVB, Signature, First Republic), and on 2024 reports 1 of 9. A model checked once at launch would not have shown this.
+
+![Performance by year](outputs/charts/performance_by_year.png)
+
+- **Input drift is measured against the training data.** The Population Stability Index (PSI) compares each input's spread each year with 2006-2009. Cost of funds and construction lending were above the 0.25 alert level in every year from 2011, so the training years were never typical. Uninsured deposits jumped in 2011-2012, most likely because of temporary unlimited FDIC cover for non-interest-bearing transaction accounts in those years: a change in what the data measures, not in the banks, and the kind of shift monitoring exists to catch.
+
+![Input drift](outputs/charts/drift_heatmap.png)
+
+- **Every flag comes with its reasons.** Each flagged bank lists the three inputs that pushed its score up most. Leverage ratio appears in 97% of flags, noncurrent loans in 64% and return on assets in 53% (`outputs/governance/flagged_with_reasons.csv`).
+- **A review policy with named human actions.** The riskiest 1% of banks each quarter go to an analyst within 5 working days; the next 4% go on a watchlist with a manual check of funding, the model's blind spot; nothing happens automatically. In the test years, 11.9% of Tier 1 banks failed within a year, 1.5% of Tier 2 and 0.02% of the rest. Overrides are logged with a reason and an approver.
+- **Retraining helps a little, not where it matters.** Adding 2011-2013 data raised average precision on 2015-2025 from 0.23 to 0.26, but it cannot teach the model about deposit runs, because quarterly filings do not capture run risk.
+
 ## Limits
 
 - **Failures are rare after 2014**, so the second test rests on 181 failure-quarters. Small differences between models there are not reliable.

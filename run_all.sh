@@ -5,3 +5,4 @@ cd "$(dirname "$0")"
 python3 src/download.py
 python3 src/build_db.py
 python3 src/model.py
+python3 src/governance.py

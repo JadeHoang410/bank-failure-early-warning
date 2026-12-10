@@ -1,0 +1,241 @@
+year,feature,label,psi,status
+2011,leverage_ratio,Leverage ratio,0.04572826786432632,Stable
+2011,roa,Return on assets,0.04418078146448848,Stable
+2011,net_interest_margin,Net interest margin,0.07156126625382325,Stable
+2011,cost_of_funds,Cost of funds,4.720391001798734,Alert
+2011,noncurrent_loans_pct,Noncurrent loans %,0.28930754846728607,Alert
+2011,net_chargeoffs_pct,Net charge-offs %,0.21884272703407287,Watch
+2011,provisions_to_assets,Provisions / assets,0.07129929552034502,Stable
+2011,foreclosed_re_pct,Foreclosed real estate %,0.4529317879546465,Alert
+2011,cre_to_assets,Commercial real estate / assets,0.05058506880585767,Stable
+2011,construction_to_assets,Construction loans / assets,0.3831253755220572,Alert
+2011,loans_to_deposits,Loans / deposits,0.2698074514947597,Alert
+2011,brokered_dep_pct,Brokered deposits %,0.04576814375369612,Stable
+2011,uninsured_dep_pct,Uninsured deposits %,0.8866249661820768,Alert
+2011,liquid_assets_pct,Cash and securities / assets,0.2248716105785143,Watch
+2011,deposit_growth_yoy,Deposit growth (1 year),0.07825585200814508,Stable
+2011,log_assets,Size (log assets),0.025397871366069788,Stable
+2012,leverage_ratio,Leverage ratio,0.08507769882244959,Stable
+2012,roa,Return on assets,0.0435360690589476,Stable
+2012,net_interest_margin,Net interest margin,0.07237804208352201,Stable
+2012,cost_of_funds,Cost of funds,6.25512882479321,Alert
+2012,noncurrent_loans_pct,Noncurrent loans %,0.19154607548699226,Watch
+2012,net_chargeoffs_pct,Net charge-offs %,0.12487792894582624,Watch
+2012,provisions_to_assets,Provisions / assets,0.04184023132328628,Stable
+2012,foreclosed_re_pct,Foreclosed real estate %,0.3813911744377299,Alert
+2012,cre_to_assets,Commercial real estate / assets,0.07374433290853176,Stable
+2012,construction_to_assets,Construction loans / assets,0.5816879720236976,Alert
+2012,loans_to_deposits,Loans / deposits,0.33559494207304796,Alert
+2012,brokered_dep_pct,Brokered deposits %,0.07621387741956226,Stable
+2012,uninsured_dep_pct,Uninsured deposits %,0.8026803959213515,Alert
+2012,liquid_assets_pct,Cash and securities / assets,0.3087077287125142,Alert
+2012,deposit_growth_yoy,Deposit growth (1 year),0.07735485914242565,Stable
+2012,log_assets,Size (log assets),0.038559208165699466,Stable
+2013,leverage_ratio,Leverage ratio,0.12956028762045646,Watch
+2013,roa,Return on assets,0.1056295272708318,Watch
+2013,net_interest_margin,Net interest margin,0.15563412597504572,Watch
+2013,cost_of_funds,Cost of funds,7.150680916749597,Alert
+2013,noncurrent_loans_pct,Noncurrent loans %,0.08751950066275198,Stable
+2013,net_chargeoffs_pct,Net charge-offs %,0.06013318890382079,Stable
+2013,provisions_to_assets,Provisions / assets,0.18563312626301343,Watch
+2013,foreclosed_re_pct,Foreclosed real estate %,0.24380415913927095,Watch
+2013,cre_to_assets,Commercial real estate / assets,0.06452953950258447,Stable
+2013,construction_to_assets,Construction loans / assets,0.6063675585574592,Alert
+2013,loans_to_deposits,Loans / deposits,0.3008879088565075,Alert
+2013,brokered_dep_pct,Brokered deposits %,0.07655630967931261,Stable
+2013,uninsured_dep_pct,Uninsured deposits %,0.24564249716110706,Watch
+2013,liquid_assets_pct,Cash and securities / assets,0.3063597428141751,Alert
+2013,deposit_growth_yoy,Deposit growth (1 year),0.19976256562539108,Watch
+2013,log_assets,Size (log assets),0.05084499844411567,Stable
+2014,leverage_ratio,Leverage ratio,0.18806448563145256,Watch
+2014,roa,Return on assets,0.13375472621438345,Watch
+2014,net_interest_margin,Net interest margin,0.14763339279295126,Watch
+2014,cost_of_funds,Cost of funds,7.417744982456328,Alert
+2014,noncurrent_loans_pct,Noncurrent loans %,0.03390086425697082,Stable
+2014,net_chargeoffs_pct,Net charge-offs %,0.08986443502908237,Stable
+2014,provisions_to_assets,Provisions / assets,0.38074917430365185,Alert
+2014,foreclosed_re_pct,Foreclosed real estate %,0.1456551838372375,Watch
+2014,cre_to_assets,Commercial real estate / assets,0.05609767253693581,Stable
+2014,construction_to_assets,Construction loans / assets,0.5362740061872717,Alert
+2014,loans_to_deposits,Loans / deposits,0.1814824768503617,Watch
+2014,brokered_dep_pct,Brokered deposits %,0.05888566607335527,Stable
+2014,uninsured_dep_pct,Uninsured deposits %,0.16080248036454026,Watch
+2014,liquid_assets_pct,Cash and securities / assets,0.23655448909471843,Watch
+2014,deposit_growth_yoy,Deposit growth (1 year),0.19056473442491137,Watch
+2014,log_assets,Size (log assets),0.06640704789915508,Stable
+2015,leverage_ratio,Leverage ratio,0.2522072357409782,Alert
+2015,roa,Return on assets,0.17969820456253466,Watch
+2015,net_interest_margin,Net interest margin,0.17660733785250637,Watch
+2015,cost_of_funds,Cost of funds,7.583680806357899,Alert
+2015,noncurrent_loans_pct,Noncurrent loans %,0.03868801343080794,Stable
+2015,net_chargeoffs_pct,Net charge-offs %,0.17475663725469442,Watch
+2015,provisions_to_assets,Provisions / assets,0.46174933779091387,Alert
+2015,foreclosed_re_pct,Foreclosed real estate %,0.06519405702264909,Stable
+2015,cre_to_assets,Commercial real estate / assets,0.04622755787581687,Stable
+2015,construction_to_assets,Construction loans / assets,0.46349693374476886,Alert
+2015,loans_to_deposits,Loans / deposits,0.10057365159628742,Watch
+2015,brokered_dep_pct,Brokered deposits %,0.0460724116668426,Stable
+2015,uninsured_dep_pct,Uninsured deposits %,0.09498813353147419,Stable
+2015,liquid_assets_pct,Cash and securities / assets,0.16585975667321687,Watch
+2015,deposit_growth_yoy,Deposit growth (1 year),0.14664812724424117,Watch
+2015,log_assets,Size (log assets),0.08606471886043253,Stable
+2016,leverage_ratio,Leverage ratio,0.29675519481347706,Alert
+2016,roa,Return on assets,0.20174445826831813,Watch
+2016,net_interest_margin,Net interest margin,0.16231176996322055,Watch
+2016,cost_of_funds,Cost of funds,7.724687452213068,Alert
+2016,noncurrent_loans_pct,Noncurrent loans %,0.058044503926631796,Stable
+2016,net_chargeoffs_pct,Net charge-offs %,0.19282889394781771,Watch
+2016,provisions_to_assets,Provisions / assets,0.3608020126684156,Alert
+2016,foreclosed_re_pct,Foreclosed real estate %,0.03358749559450506,Stable
+2016,cre_to_assets,Commercial real estate / assets,0.03255831178908015,Stable
+2016,construction_to_assets,Construction loans / assets,0.4110610426918692,Alert
+2016,loans_to_deposits,Loans / deposits,0.06385729302059727,Stable
+2016,brokered_dep_pct,Brokered deposits %,0.04386590727081205,Stable
+2016,uninsured_dep_pct,Uninsured deposits %,0.058249194861954484,Stable
+2016,liquid_assets_pct,Cash and securities / assets,0.11436669606777639,Watch
+2016,deposit_growth_yoy,Deposit growth (1 year),0.12143536720762543,Watch
+2016,log_assets,Size (log assets),0.10960932662858083,Watch
+2017,leverage_ratio,Leverage ratio,0.35391996229761846,Alert
+2017,roa,Return on assets,0.21328422742485598,Watch
+2017,net_interest_margin,Net interest margin,0.16320799869548736,Watch
+2017,cost_of_funds,Cost of funds,7.602773154274139,Alert
+2017,noncurrent_loans_pct,Noncurrent loans %,0.07713938745381571,Stable
+2017,net_chargeoffs_pct,Net charge-offs %,0.1938398676679718,Watch
+2017,provisions_to_assets,Provisions / assets,0.3872357795753008,Alert
+2017,foreclosed_re_pct,Foreclosed real estate %,0.030722977964734575,Stable
+2017,cre_to_assets,Commercial real estate / assets,0.02541184471458949,Stable
+2017,construction_to_assets,Construction loans / assets,0.40815080444330865,Alert
+2017,loans_to_deposits,Loans / deposits,0.044000042792498834,Stable
+2017,brokered_dep_pct,Brokered deposits %,0.03868008087995345,Stable
+2017,uninsured_dep_pct,Uninsured deposits %,0.034845800320668474,Stable
+2017,liquid_assets_pct,Cash and securities / assets,0.08986385939905582,Stable
+2017,deposit_growth_yoy,Deposit growth (1 year),0.12827329347362237,Watch
+2017,log_assets,Size (log assets),0.13723028443855703,Watch
+2018,leverage_ratio,Leverage ratio,0.4469239645636373,Alert
+2018,roa,Return on assets,0.2674410422592753,Alert
+2018,net_interest_margin,Net interest margin,0.11191171551847542,Watch
+2018,cost_of_funds,Cost of funds,7.006374715776596,Alert
+2018,noncurrent_loans_pct,Noncurrent loans %,0.0972827194753487,Stable
+2018,net_chargeoffs_pct,Net charge-offs %,0.2626237261201373,Alert
+2018,provisions_to_assets,Provisions / assets,0.3970806291883255,Alert
+2018,foreclosed_re_pct,Foreclosed real estate %,0.05176527833713913,Stable
+2018,cre_to_assets,Commercial real estate / assets,0.02415842218285277,Stable
+2018,construction_to_assets,Construction loans / assets,0.3875940825161937,Alert
+2018,loans_to_deposits,Loans / deposits,0.02604435940176559,Stable
+2018,brokered_dep_pct,Brokered deposits %,0.03827726200789745,Stable
+2018,uninsured_dep_pct,Uninsured deposits %,0.02046228078817635,Stable
+2018,liquid_assets_pct,Cash and securities / assets,0.06455825934204358,Stable
+2018,deposit_growth_yoy,Deposit growth (1 year),0.1638431440144453,Watch
+2018,log_assets,Size (log assets),0.15847102814441144,Watch
+2019,leverage_ratio,Leverage ratio,0.527058715219623,Alert
+2019,roa,Return on assets,0.26558045809234815,Alert
+2019,net_interest_margin,Net interest margin,0.08491915934277752,Stable
+2019,cost_of_funds,Cost of funds,5.762516468502881,Alert
+2019,noncurrent_loans_pct,Noncurrent loans %,0.11166061331997959,Watch
+2019,net_chargeoffs_pct,Net charge-offs %,0.21868483515789866,Watch
+2019,provisions_to_assets,Provisions / assets,0.36446076297409513,Alert
+2019,foreclosed_re_pct,Foreclosed real estate %,0.07354260121436981,Stable
+2019,cre_to_assets,Commercial real estate / assets,0.02749647256756574,Stable
+2019,construction_to_assets,Construction loans / assets,0.377954548560698,Alert
+2019,loans_to_deposits,Loans / deposits,0.04407596301141414,Stable
+2019,brokered_dep_pct,Brokered deposits %,0.04421066471027889,Stable
+2019,uninsured_dep_pct,Uninsured deposits %,0.01122147067108149,Stable
+2019,liquid_assets_pct,Cash and securities / assets,0.07358615005151753,Stable
+2019,deposit_growth_yoy,Deposit growth (1 year),0.10174957473183951,Watch
+2019,log_assets,Size (log assets),0.19095644711139248,Watch
+2020,leverage_ratio,Leverage ratio,0.2430410098283216,Watch
+2020,roa,Return on assets,0.145237196656498,Watch
+2020,net_interest_margin,Net interest margin,0.23105165260136762,Watch
+2020,cost_of_funds,Cost of funds,6.631428820942615,Alert
+2020,noncurrent_loans_pct,Noncurrent loans %,0.11439047348626943,Watch
+2020,net_chargeoffs_pct,Net charge-offs %,0.25010855332881315,Alert
+2020,provisions_to_assets,Provisions / assets,0.09558609529340155,Stable
+2020,foreclosed_re_pct,Foreclosed real estate %,0.15015683195863674,Watch
+2020,cre_to_assets,Commercial real estate / assets,0.0758184410701362,Stable
+2020,construction_to_assets,Construction loans / assets,0.4496138893447476,Alert
+2020,loans_to_deposits,Loans / deposits,0.08391137832224263,Stable
+2020,brokered_dep_pct,Brokered deposits %,0.06409623043947507,Stable
+2020,uninsured_dep_pct,Uninsured deposits %,0.018597067650094275,Stable
+2020,liquid_assets_pct,Cash and securities / assets,0.1477379432770275,Watch
+2020,deposit_growth_yoy,Deposit growth (1 year),0.40621794019400886,Alert
+2020,log_assets,Size (log assets),0.28059988918080914,Alert
+2021,leverage_ratio,Leverage ratio,0.12516720393413677,Watch
+2021,roa,Return on assets,0.30701591913508325,Alert
+2021,net_interest_margin,Net interest margin,0.5006580049156949,Alert
+2021,cost_of_funds,Cost of funds,7.698664002755878,Alert
+2021,noncurrent_loans_pct,Noncurrent loans %,0.21216748110782224,Watch
+2021,net_chargeoffs_pct,Net charge-offs %,0.6230195707892932,Alert
+2021,provisions_to_assets,Provisions / assets,0.7412190846483043,Alert
+2021,foreclosed_re_pct,Foreclosed real estate %,0.35232809657400144,Alert
+2021,cre_to_assets,Commercial real estate / assets,0.09147418861189086,Stable
+2021,construction_to_assets,Construction loans / assets,0.46621359750699476,Alert
+2021,loans_to_deposits,Loans / deposits,0.4568987274500878,Alert
+2021,brokered_dep_pct,Brokered deposits %,0.11718634871200127,Watch
+2021,uninsured_dep_pct,Uninsured deposits %,0.09197938759001718,Stable
+2021,liquid_assets_pct,Cash and securities / assets,0.4994040822461558,Alert
+2021,deposit_growth_yoy,Deposit growth (1 year),0.7257730070154867,Alert
+2021,log_assets,Size (log assets),0.390341954859389,Alert
+2022,leverage_ratio,Leverage ratio,0.15536503746045544,Watch
+2022,roa,Return on assets,0.21389385921340826,Watch
+2022,net_interest_margin,Net interest margin,0.7006462556096891,Alert
+2022,cost_of_funds,Cost of funds,7.714318373951624,Alert
+2022,noncurrent_loans_pct,Noncurrent loans %,0.3950029876454867,Alert
+2022,net_chargeoffs_pct,Net charge-offs %,0.705605839165258,Alert
+2022,provisions_to_assets,Provisions / assets,0.7795957464548329,Alert
+2022,foreclosed_re_pct,Foreclosed real estate %,0.6038329800362409,Alert
+2022,cre_to_assets,Commercial real estate / assets,0.03464582031100683,Stable
+2022,construction_to_assets,Construction loans / assets,0.3088017024992087,Alert
+2022,loans_to_deposits,Loans / deposits,0.3568220614162344,Alert
+2022,brokered_dep_pct,Brokered deposits %,0.08905093741120831,Stable
+2022,uninsured_dep_pct,Uninsured deposits %,0.17412737822344868,Watch
+2022,liquid_assets_pct,Cash and securities / assets,0.3789097796296923,Alert
+2022,deposit_growth_yoy,Deposit growth (1 year),0.06070460294512684,Stable
+2022,log_assets,Size (log assets),0.43802448858382226,Alert
+2023,leverage_ratio,Leverage ratio,0.31591766421515,Alert
+2023,roa,Return on assets,0.17119349269311565,Watch
+2023,net_interest_margin,Net interest margin,0.16430868645410412,Watch
+2023,cost_of_funds,Cost of funds,2.435600877178099,Alert
+2023,noncurrent_loans_pct,Noncurrent loans %,0.41999376582125436,Alert
+2023,net_chargeoffs_pct,Net charge-offs %,0.5194444714173222,Alert
+2023,provisions_to_assets,Provisions / assets,0.5594640880819473,Alert
+2023,foreclosed_re_pct,Foreclosed real estate %,0.7284399988098731,Alert
+2023,cre_to_assets,Commercial real estate / assets,0.02423492082647316,Stable
+2023,construction_to_assets,Construction loans / assets,0.27654171562667174,Alert
+2023,loans_to_deposits,Loans / deposits,0.09534302824605778,Stable
+2023,brokered_dep_pct,Brokered deposits %,0.021276654240811675,Stable
+2023,uninsured_dep_pct,Uninsured deposits %,0.11407481858737939,Watch
+2023,liquid_assets_pct,Cash and securities / assets,0.17485281794723337,Watch
+2023,deposit_growth_yoy,Deposit growth (1 year),0.4111831899999621,Alert
+2023,log_assets,Size (log assets),0.46730294485812873,Alert
+2024,leverage_ratio,Leverage ratio,0.36322344211820845,Alert
+2024,roa,Return on assets,0.11578762319220864,Watch
+2024,net_interest_margin,Net interest margin,0.24536120553824609,Watch
+2024,cost_of_funds,Cost of funds,0.4744273527549216,Alert
+2024,noncurrent_loans_pct,Noncurrent loans %,0.278237023843268,Alert
+2024,net_chargeoffs_pct,Net charge-offs %,0.3708652045307591,Alert
+2024,provisions_to_assets,Provisions / assets,0.5168267637611872,Alert
+2024,foreclosed_re_pct,Foreclosed real estate %,0.6630980898025489,Alert
+2024,cre_to_assets,Commercial real estate / assets,0.023739227506594164,Stable
+2024,construction_to_assets,Construction loans / assets,0.3191461888031381,Alert
+2024,loans_to_deposits,Loans / deposits,0.06347152915984379,Stable
+2024,brokered_dep_pct,Brokered deposits %,0.0325159871674617,Stable
+2024,uninsured_dep_pct,Uninsured deposits %,0.10400577760009126,Watch
+2024,liquid_assets_pct,Cash and securities / assets,0.12590039008438217,Watch
+2024,deposit_growth_yoy,Deposit growth (1 year),0.1529770904141597,Watch
+2024,log_assets,Size (log assets),0.518982575460582,Alert
+2025,leverage_ratio,Leverage ratio,0.45690116994934105,Alert
+2025,roa,Return on assets,0.17117245367973385,Watch
+2025,net_interest_margin,Net interest margin,0.0652394997625316,Stable
+2025,cost_of_funds,Cost of funds,0.7102352497454942,Alert
+2025,noncurrent_loans_pct,Noncurrent loans %,0.17786473589196597,Watch
+2025,net_chargeoffs_pct,Net charge-offs %,0.33539262706109585,Alert
+2025,provisions_to_assets,Provisions / assets,0.3711094575006975,Alert
+2025,foreclosed_re_pct,Foreclosed real estate %,0.547531208207976,Alert
+2025,cre_to_assets,Commercial real estate / assets,0.028045144724623553,Stable
+2025,construction_to_assets,Construction loans / assets,0.3315362982195088,Alert
+2025,loans_to_deposits,Loans / deposits,0.07605947815726236,Stable
+2025,brokered_dep_pct,Brokered deposits %,0.026575327705478075,Stable
+2025,uninsured_dep_pct,Uninsured deposits %,0.119939760449701,Watch
+2025,liquid_assets_pct,Cash and securities / assets,0.12012435701072804,Watch
+2025,deposit_growth_yoy,Deposit growth (1 year),0.13894261682506293,Watch
+2025,log_assets,Size (log assets),0.5700396888086208,Alert

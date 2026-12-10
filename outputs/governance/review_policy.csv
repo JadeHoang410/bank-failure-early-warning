@@ -1,0 +1,4 @@
+tier,applies_to,action,owner,deadline
+Tier 1: Escalate,Riskiest 1% of banks each quarter,Analyst review of the bank's latest filing and supervisory history; written recommendation to the credit committee,Named credit analyst,5 working days
+Tier 2: Watchlist,Riskiest 5% of banks each quarter,Add to watchlist; review at next quarterly filing; check funding and uninsured deposits by hand (the model's known blind spot),Portfolio monitoring team,Next quarter
+Tier 3: No action,All other banks,None. Model score recorded only,-,-
