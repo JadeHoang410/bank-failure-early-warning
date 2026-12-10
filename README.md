@@ -27,7 +27,7 @@ Using only what a bank reports each quarter, can we tell which banks will fail w
 | 3. Model | Logistic regression and gradient boosting, trained on 2006-2009 reports, tested on 2011-2013 and 2014-2025 | `src/model.py` |
 | 4. Baselines | Texas ratio and low leverage ratio, the rules of thumb analysts use | `src/model.py` |
 | 5. Case study | Silicon Valley Bank's 2021-2022 filings scored against all banks in the same quarter | `outputs/svb_case.csv` |
-| 6. Dashboard | Power BI page from the CSV outputs | `docs/power_bi_guide.md` |
+| 6. Governance | Drift monitoring, performance by year, reasons for each flag, review tiers, retraining test, model card | `src/governance.py`, `docs/model_card.md` |
 
 **Keeping the test honest:** reports from 2010 are left out, so no bank's failure appears in both the training and the test data. Each feature is clipped at the training data's 1st and 99th percentiles, and missing values are filled with the training median, so nothing from the test years leaks into training. Overlapping measures (three capital ratios, deposit and asset growth) were cut to one each, because together they flipped coefficient signs and made the model unreadable.
 
